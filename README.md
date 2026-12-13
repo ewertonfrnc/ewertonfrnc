@@ -6,7 +6,7 @@ Frontend Engineer with 5+ years of experience. I work remotely from Brazil, on G
 
 At Oto CRM, a B2B SaaS for retail:
 
-- A visual email builder that went from an overnight MVP to production in 2 months. 40+ retail brands use it today.
+- A visual email builder that went from an overnight MVP to production in 6 weeks. 40+ retail brands use it today.
 - The web version of the campaigns workflow, ported from React Native. Hundreds of store staff on 2 to 4 GB RAM phones now use it in the browser.
 - The modernization of the main SPA with TypeScript and Vue 3 through @vue/compat, which raised team productivity while we kept shipping features.
 
